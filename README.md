@@ -1,11 +1,11 @@
-# BitHEL
-This repository hosts BitHEL (Bitstream High-Entropy Layout), a lossless compression scheme designed for high-entropy, small-scale bitstreams. The repository is associated with a manuscript currently under review. To promote transparency, enable independent verification, and support future research the source code is made publicly available.
-
-### Versions and releases
+## Versions and releases
 
 The BitHEL repository provides the source code and supporting research materials for the Bitstream High-Entropy Layout lossless compression scheme.
 
-- **v0.1.0**: Initial public source-code release. [View source snapshot](https://github.com/MUT-RnD/BitHEL/tree/v0.1.0).
+- **[v0.1.0](https://github.com/MUT-RnD/BitHEL/releases/tag/v0.1.0)**: Initial public reference implementation, preserved for reproducibility.
+- **[v0.1.1](https://github.com/MUT-RnD/BitHEL/releases/tag/v0.1.1)**: Latest published release, featuring histogram-based mode selection, streamlined prefix-tree decoding, and a configurable Bernoulli compression benchmark. The coding scheme and compressed output remain unchanged for identical inputs.
 - **main**: Active development branch containing the latest committed project files.
 
-Earlier releases are preserved for reproducibility. Future updates will be documented through GitHub releases.
+Earlier releases are preserved for reproducibility. Researchers are encouraged to use a fixed release tag for reproducible experiments.
+
+**All releases:** https://github.com/MUT-RnD/BitHEL/releases
