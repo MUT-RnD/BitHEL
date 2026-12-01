@@ -1,0 +1,2 @@
+# Tested native BitHEL coding dependency
+bitarray==3.12.4
